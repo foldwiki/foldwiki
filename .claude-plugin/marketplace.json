@@ -1,0 +1,12 @@
+{
+  "name": "foldwiki",
+  "owner": { "name": "Foldwiki" },
+  "metadata": { "description": "Foldwiki plugins for Obsidian and Claude" },
+  "plugins": [
+    {
+      "name": "foldwiki",
+      "source": "./plugin",
+      "description": "Fold a messy Obsidian inbox into clean, linked notes. Plan first, undo any time."
+    }
+  ]
+}

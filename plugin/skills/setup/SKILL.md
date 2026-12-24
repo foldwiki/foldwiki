@@ -1,0 +1,52 @@
+---
+name: setup
+description: Prepare an Obsidian vault or a folder of Markdown notes for Foldwiki. Use when the user says "set up Foldwiki", asks to get started with it, or asks to fold an inbox in a vault that has no "Foldwiki Rules.md" note yet.
+---
+
+# Set up Foldwiki
+
+Goal: agree where things live, then write one short rules note. Never move, rename, edit or delete an existing note during setup.
+
+## 1. Find the vault
+
+Work only in the folder the user connected. A folder that contains `.obsidian` is an Obsidian vault; a plain folder of `.md` files works too. If no folder is connected, ask the user to connect their vault folder and stop. If `Foldwiki Rules.md` already exists at the top of the vault, say Foldwiki is already set up, show its settings, and ask what to change.
+
+## 2. Look before asking
+
+List folder and file names; do not read the notes' contents yet. Work out:
+
+- **Inbox:** where unsorted captures land. Common names: Inbox, 00 Inbox, Capture, Clippings, raw. Notes may also sit loose at the top of the vault.
+- **Notes:** where finished notes live. This can be the whole vault.
+- **Archive:** where processed captures go.
+- **Link style:** read `useMarkdownLinks` in `.obsidian/app.json`. Missing or `false` means `[[wikilinks]]`; `true` means Markdown links. Do not edit anything in `.obsidian`.
+- **Properties in use:** open at most five finished notes and see which properties they already share.
+
+## 3. Propose
+
+Show the setup in a small table (setting, value, why) and ask for a yes or changes. Reuse the user's own folders and property names. Suggest a new folder only for a role nothing fills; defaults are `Inbox`, `Notes` and `Archive`. Also ask which folders are private. Skip private folders completely: do not open, list, search or link to their notes.
+
+Wait for the answer. Create nothing before it.
+
+## 4. Write the rules note
+
+After a yes, create any missing folders and write `Foldwiki Rules.md` at the top of the vault:
+
+```markdown
+# Foldwiki Rules
+
+Edit this note any time. Foldwiki reads it before every run.
+
+- Inbox: Inbox
+- Notes: Notes
+- Archive: Archive
+- Private folders (never opened): none
+- Link style: wikilinks
+- Properties on new notes: summary, related
+- Notes per run: 15
+
+## My own rules
+
+- (Write anything here, for example "keep book notes in Notes/Books".)
+```
+
+Fill in the agreed values. End by telling the user, in one or two sentences, what was created and that they can now say "fold my inbox".

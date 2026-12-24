@@ -1,0 +1,76 @@
+# Foldwiki
+
+**Turn a messy Obsidian inbox into clean, linked notes. You approve the plan before anything changes.**
+
+You save clippings, highlights and half-thoughts all week. Foldwiki teaches Claude to sort them with you: it reads the inbox, finds the notes each capture belongs to, and shows you a plan. Say yes and it does the filing. Say "undo the last fold" and your notes go back to how they were.
+
+It works in the Claude desktop app, so you can use it without a terminal, Python or any code.
+
+## What a run looks like
+
+You say **"fold my inbox"**. Claude answers with a plan:
+
+| # | Capture | Action | Goes to | Why |
+|---|---|---|---|---|
+| 1 | `Untitled 14` | Merge | `Spaced repetition` | Podcast claims about the daily card cap. They disagree with your note. |
+| 2 | `balcony` | Merge | `Garden plan` | Basil can go outside from May; mint needs its own pot. |
+| 3 | `2026-11-03 clip` | New | `Let folders emerge like desire paths` | No note covers this idea yet. |
+| 4 | `shopping` | Ask | Stays in the inbox | The date has passed. Archive it? |
+
+> Nothing has changed yet. Say yes to apply all of it, or tell me which rows to change.
+
+This is shortened from a real run on the [sample vault](sample-vault) in this repository.
+
+## What it promises
+
+- **You see the plan first.** No file changes until you approve it.
+- **Nothing is deleted.** Processed captures move to an archive folder with their text unchanged.
+- **Your words stay.** Foldwiki adds to your notes and does not rewrite them.
+- **Disagreements are shown.** When a capture contradicts a note, you get both sides with their sources.
+- **You can undo a run.** Each run saves copies of the notes it changes, plus a receipt you can read.
+
+These are instructions that Claude follows. They are tested, but an AI can still make mistakes, so keep a backup of your vault as you would with any tool that edits files.
+
+## Install
+
+You need the [Claude desktop app](https://claude.com/download) on a paid Claude plan, because working with a folder on your computer uses Cowork, and a folder of Markdown notes. Obsidian is optional but recommended.
+
+1. In Claude, open **Customize > Plugins** (or **Plugins** in the sidebar).
+2. Choose **Add > Add marketplace** and enter `foldwiki/foldwiki`.
+3. Add the **Foldwiki** plugin.
+4. Start a conversation, connect your vault folder, and say **"set up Foldwiki"**.
+
+**First time?** Download the [sample vault](sample-vault) and try it there before using your own notes.
+
+<details>
+<summary>Using Claude Code instead</summary>
+
+```bash
+claude plugin marketplace add foldwiki/foldwiki
+claude plugin install foldwiki@foldwiki
+```
+
+Then start `claude` in your vault folder.
+</details>
+
+## Use
+
+| Say | What happens |
+|---|---|
+| "Set up Foldwiki" | Claude looks at your folders, suggests settings and writes one note, `Foldwiki Rules.md`. Your notes are not moved. |
+| "Fold my inbox" | You get a plan, then the changes after your yes. |
+| "Undo the last fold" | Notes and captures go back. Claude asks first about anything you edited since. |
+
+Edit `Foldwiki Rules.md` whenever you like. That is where you name private folders, which Foldwiki is told never to open, and add rules such as "keep book notes in Notes/Books".
+
+## Privacy
+
+Foldwiki collects nothing and connects to nothing. Your files stay in your folder. The notes Claude opens are processed by Claude under your own account and its privacy settings, so list anything you want left alone as a private folder.
+
+## Questions and problems
+
+Open an issue in this repository. Please leave private note contents out of it.
+
+## License
+
+MIT. Foldwiki is an independent project, not affiliated with Obsidian or Anthropic.

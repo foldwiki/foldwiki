@@ -1,7 +1,7 @@
 {
   "name": "foldwiki",
   "displayName": "Foldwiki",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Throw in work, people, projects and half-ideas. Claude finds each one a place in your Obsidian notes. Claude shows you a plan first, changes nothing until you say yes, and can undo any run. No terminal or code needed.",
   "author": { "name": "Foldwiki" },
   "license": "MIT",

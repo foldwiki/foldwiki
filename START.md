@@ -11,9 +11,9 @@ I am not technical. Do the steps yourself, and before each permission tell me in
    claude plugin marketplace add foldwiki/foldwiki
    claude plugin install foldwiki@foldwiki
    If there is no "claude" command on this computer, download the repository instead and copy each folder inside plugin/skills to my personal Claude skills folder (~/.claude/skills), adding "foldwiki-" to the start of its name. Do not overwrite anything that is already there.
-2. Find my notes. Obsidian keeps a list of its vaults in a file called obsidian.json in its settings folder. Look there first, then for folders that contain ".obsidian" in my Documents folder. Look at names only and do not open any notes. If you find one, ask me if it is the right one. If you find several, ask me which. If you find none, suggest a new folder called "My Notes" in Documents and create it after I say yes.
+2. Find my notes. Obsidian keeps a list of its vaults in a file called obsidian.json in its settings folder. Look there first, then for folders that contain ".obsidian" in my Documents folder. Look at names only and do not open any notes. Then ask me which folder to use. Always include the choice of a new, empty folder called "My Notes" in Documents, so I can try Foldwiki without touching the notes I have. Create it only after I say yes.
 3. Read the plugin's setup skill (skills/setup/SKILL.md, in the folder where the plugin was installed) and follow it for that folder.
-4. Finish by telling me how to open that folder next time (a new session in the Code tab of the desktop app if I am using the app; the terminal only if I am already in one), and the three things I can say: "drop this", "fold my inbox" and "undo the last fold".
+4. Finish by telling me how to open that folder next time (a new session in the Code tab of the desktop app if I am using the app; the terminal only if I am already in one), and what I can say: "drop this", "fold my inbox", "what do I know about...", "undo the last fold" and "update Foldwiki".
 ```
 
 Nothing in your notes changes during this. Setup adds one note, `Foldwiki Rules.md`, and any folders you agree to.

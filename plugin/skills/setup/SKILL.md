@@ -1,6 +1,6 @@
 ---
 name: setup
-description: Prepare an Obsidian vault or a folder of Markdown notes for Foldwiki. Use when the user says "set up Foldwiki", asks to get started with it, or asks to fold an inbox in a vault that has no "Foldwiki Rules.md" note yet.
+description: Prepare an Obsidian vault or a folder of Markdown notes for Foldwiki. Use when the user says "set up Foldwiki", asks to get started with it, asks to fold an inbox in a vault that has no "Foldwiki Rules.md" note yet, or says "update Foldwiki".
 ---
 
 # Set up Foldwiki
@@ -56,3 +56,11 @@ Edit this note any time. Foldwiki reads it before every run.
 ```
 
 Fill in the agreed values. End by telling the user, in one or two sentences, what was created and that they can now throw anything in by saying "drop this" followed by the text, and sort it by saying "fold my inbox".
+
+## Updating Foldwiki
+
+Only when the user asks for an update. This changes Foldwiki itself, never their notes.
+
+1. Find how it was installed. If the `claude` command exists and `claude plugin list` shows `foldwiki@foldwiki`, run `claude plugin marketplace update foldwiki`, then `claude plugin update foldwiki@foldwiki`.
+2. Otherwise it was copied: folders starting with `foldwiki-` in the user's Claude skills folder (`~/.claude/skills`). Download https://github.com/foldwiki/foldwiki to a temporary folder and compare its `plugin/skills` folders with the copies. If nothing differs, say it is up to date and stop. Otherwise say in plain words what is new and wait for a yes. Then move the old `foldwiki-` folders into a dated backup folder outside the skills folder, and copy the new ones in with the same `foldwiki-` prefix. Touch no other skill.
+3. Say what changed, and that a new conversation will use it.

@@ -68,7 +68,11 @@ Then start `claude` in your vault folder.
 | "Set up Foldwiki" | Claude looks at your folders, suggests settings and writes one note, `Foldwiki Rules.md`. Your notes are not moved. |
 | "Drop this: ..." | Your text is saved to the inbox, word for word. |
 | "Fold my inbox" | You get a plan, then the changes after your yes. |
+| "Break this into notes" (with a PDF or document) | One note per idea, with page numbers and links, after your yes. |
+| "What do I know about...?", "Get me ready for my exam", "What is still open?" | An answer from your own notes, naming each one. Nothing is changed. |
 | "Undo the last fold" | Notes and captures go back. Claude asks first about anything you edited since. |
+
+You can also save things without opening Claude: the [bookmark on our website](https://foldwiki.github.io/#ways) or the [Obsidian Web Clipper](https://obsidian.md/clipper), both into a folder called Inbox.
 
 To-dos are lines in one note. Foldwiki does not send reminders.
 

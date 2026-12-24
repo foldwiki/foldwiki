@@ -1,6 +1,6 @@
 ---
 name: fold
-description: Turn unsorted captures in an Obsidian inbox into clean, linked notes, with a plan the user approves before any file changes. Use when the user says "fold my inbox", "process my inbox", "sort my captures", or asks to merge loose notes, clippings or highlights into the notes they already have.
+description: Turn unsorted captures in an Obsidian inbox into clean, linked notes, with a plan the user approves before any file changes. Use when the user says "fold my inbox", "process my inbox", "sort my captures", asks to merge loose notes, clippings or highlights into the notes they already have, or gives a file (a PDF, paper, lecture, report or transcript) and wants it broken into notes.
 ---
 
 # Fold the inbox
@@ -27,6 +27,15 @@ Read `Foldwiki Rules.md` at the top of the vault. If it is missing, use the `set
 Take the oldest captures first, up to "Notes per run". Say how many are left over. For each one, search the notes folder by its key terms, not only its title, and open the closest matches. Most captures belong in a note that already exists. Search the people and projects folders too.
 
 One capture can hold several things: a remark about a person, a step in a project, a task and an idea in the same breath. Find a place for each, and lose none.
+
+**Files.** A long document, in the inbox or attached to the conversation, becomes several notes instead of one summary. Read all of it; if you could only read part, say which part. Then plan:
+
+- One **source note**, named after the document: what it is, who wrote it and when if it says so, two or three sentences on its point, and links to every note made from it.
+- One note per idea worth finding again, usually three to ten. The title states the idea. Each note stands on its own, gives the page or section it came from, and links to the source note and to the notes it truly relates to, old and new.
+- What an existing note already covers is a **Merge**, not a new note.
+- Keep the document's claims apart from the user's own remarks. Quote exact words only when they matter, in quotation marks. Never fill a gap from general knowledge.
+
+In the plan, a file gets one row, with its notes listed under "Goes to". A file in the vault moves to the archive like any capture. An attached file is copied to the archive if your tools can do that; if they cannot, say so in the plan, and name the file in the source note without linking to it.
 
 ## 3. Show the plan
 
@@ -58,6 +67,8 @@ Finish with: "Nothing has changed yet. Say yes to apply all of it, or tell me wh
 ## 4. Apply the approved rows
 
 Do only what was approved; an unanswered "Ask" row stays in the inbox. If a note changed since the plan, read it again and work from the new version.
+
+Work with whatever file tools the app gives you, including a connected folder or a filesystem connector. If a tool cannot copy a file, read it and write the same text to the new place.
 
 Use simple file steps, one kind at a time (copy, then edit, then move), so each is easy to read if the app asks the user to allow it. The user may never have used a terminal: do not hand them commands to run. If a step is refused, stop, say in plain words what is done and what is not, and offer to continue.
 

@@ -2,6 +2,8 @@
 
 **Turn a messy Obsidian inbox into clean, linked notes. You approve the plan before anything changes.**
 
+[See it fold an inbox](https://foldwiki.github.io)
+
 You save clippings, highlights and half-thoughts all week. Foldwiki teaches Claude to sort them with you: it reads the inbox, finds the notes each capture belongs to, and shows you a plan. Say yes and it does the filing. Say "undo the last fold" and your notes go back to how they were.
 
 It works in the Claude desktop app, so you can use it without a terminal, Python or any code.

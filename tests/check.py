@@ -8,6 +8,7 @@ step, orig, vault = sys.argv[1], Path(sys.argv[2]), Path(sys.argv[3])
 files = lambda r: {str(p.relative_to(r)): p.read_bytes() for p in r.rglob("*") if p.is_file()}
 a, b = files(orig), files(vault)
 fails = []
+LIVE = ("Notes/", "People/", "Projects/", "To-dos.md")
 def ok(cond, msg):
     print(("ok   " if cond else "FAIL ") + msg)
     if not cond: fails.append(msg)
@@ -22,14 +23,14 @@ elif step == "fold":
     ok(bool(gone), f"captures left the inbox ({len(gone)})")
     ok(all(a[k] in arch.values() for k in gone), "each one is in Archive with the same text")
     for k in a:
-        if k.startswith("Notes/") and k in b and a[k] != b[k]:
+        if k.startswith(LIVE) and k in b and a[k] != b[k]:
             new = b[k].decode(); lost = [l for l in a[k].decode().splitlines() if l.strip() and l not in new.splitlines() and not l.startswith("related")]
             ok(not lost, f"{k}: earlier lines kept {lost or ''}")
             ok(any("/before/" in p and v == a[k] for p, v in b.items()), f"{k}: copy in before/")
     ok(any(k.startswith("Foldwiki/Runs/") and k.endswith("receipt.md") for k in b), "receipt written")
     names = {Path(k).stem for k in b} | {Path(k).name for k in b} | set(b) | {k[:-3] for k in b if k.endswith(".md")}
     for k, v in b.items():
-        if k.startswith("Notes/"):
+        if k.startswith(LIVE):
             t = v.decode()
             for l in re.findall(r"\[\[([^\]|#]+)", t):
                 ok(l.strip() in names, f"{k}: link [[{l}]] exists")

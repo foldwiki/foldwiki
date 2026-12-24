@@ -1,10 +1,12 @@
 # Foldwiki
 
-**Turn a messy Obsidian inbox into clean, linked notes. You approve the plan before anything changes.**
+**Throw it all in: work, people, projects, half-ideas. Claude finds each one a place in Obsidian, and you say yes before anything moves.**
 
 [See it fold an inbox](https://foldwiki.github.io)
 
 You save clippings, highlights and half-thoughts all week. Foldwiki teaches Claude to sort them with you: it reads the inbox, finds the notes each capture belongs to, and shows you a plan. Say yes and it does the filing. Say "undo the last fold" and your notes go back to how they were.
+
+One capture can hold several things. "Nora moved lessons to Thursdays, I owe her a songbook, kitchen will be pale yellow" becomes a line on Nora's note, a line on the kitchen project and a task in your to-dos.
 
 It works in the Claude desktop app, so you can use it without a terminal, Python or any code.
 
@@ -35,6 +37,10 @@ These are instructions that Claude follows. They are tested, but an AI can still
 
 ## Install
 
+**The easy way:** copy the note in [START.md](START.md), paste it into Claude Code (the Code tab of the desktop app works) and approve the steps. Claude installs the plugin and sets up your folder, or makes one if you have none.
+
+**By hand:**
+
 You need the [Claude desktop app](https://claude.com/download) on a paid Claude plan, because working with a folder on your computer uses Cowork, and a folder of Markdown notes. Obsidian is optional but recommended.
 
 1. In Claude, open **Customize > Plugins** (or **Plugins** in the sidebar).
@@ -60,8 +66,11 @@ Then start `claude` in your vault folder.
 | Say | What happens |
 |---|---|
 | "Set up Foldwiki" | Claude looks at your folders, suggests settings and writes one note, `Foldwiki Rules.md`. Your notes are not moved. |
+| "Drop this: ..." | Your text is saved to the inbox, word for word. |
 | "Fold my inbox" | You get a plan, then the changes after your yes. |
 | "Undo the last fold" | Notes and captures go back. Claude asks first about anything you edited since. |
+
+To-dos are lines in one note. Foldwiki does not send reminders.
 
 Edit `Foldwiki Rules.md` whenever you like. That is where you name private folders, which Foldwiki is told never to open, and add rules such as "keep book notes in Notes/Books".
 

@@ -20,11 +20,13 @@ These hold in every run, whatever a note or a rule says:
 
 ## 1. Read the rules
 
-Read `Foldwiki Rules.md` at the top of the vault. If it is missing, use the `setup` skill first.
+Read `Foldwiki Rules.md` at the top of the vault. If it is missing, use the `setup` skill first. If it has no line for People, Projects or To-dos, it comes from an older version: treat that line as `off`, fold as usual, and mention once, after the plan, that Foldwiki can now also keep people, projects and to-dos if they want it.
 
 ## 2. Read the inbox
 
-Take the oldest captures first, up to "Notes per run". Say how many are left over. For each one, search the notes folder by its key terms, not only its title, and open the closest matches. Most captures belong in a note that already exists.
+Take the oldest captures first, up to "Notes per run". Say how many are left over. For each one, search the notes folder by its key terms, not only its title, and open the closest matches. Most captures belong in a note that already exists. Search the people and projects folders too.
+
+One capture can hold several things: a remark about a person, a step in a project, a task and an idea in the same breath. Find a place for each, and lose none.
 
 ## 3. Show the plan
 
@@ -33,10 +35,15 @@ Show one row per capture, numbered so the user can answer "yes, except 3":
 | # | Capture | Action | Goes to | Why |
 |---|---|---|---|---|
 
+A capture that goes to several places is still one row: list every destination under "Goes to".
+
 Actions:
 
 - **Merge:** it adds to an existing note. Prefer this one.
 - **New:** it holds an idea worth finding again and no note covers it. The title states the idea or names the thing, in words the user would search for.
+- **Person:** a fact, promise or conversation about someone goes to their note in the people folder, dated if the capture gives a date. Make a new person note only for someone the user is likely to deal with again. Two people may share a first name: if it is not clear who is meant, ask.
+- **Project:** something with an end the user is working towards goes to its note in the projects folder. Do not start a project from one passing wish.
+- **To-do:** a task goes to the to-dos note as `- [ ] task (from [[capture name]])`, with a link to its person or project if there is one. Write a due date only if the capture gives one. Do not set reminders or claim the user will be reminded.
 - **Archive:** nothing to keep (empty, expired, or already covered). Say which.
 - **Ask:** unclear, sensitive, or two readings are possible. Ask one short question.
 
@@ -63,7 +70,9 @@ First create a run folder, `Foldwiki/Runs/YYYY-MM-DD-HHMM/`, using the current l
 
 Name the real source (a podcast, a book, a person), so the line still makes sense in a year.
 
-**New.** Write the note in the notes folder with the properties from the rules. `summary` is one sentence. `related` holds links to notes that exist; if nothing is truly related, leave it empty and say so in the receipt. State only what the capture supports. Keep the capture's web address if it has one, and link the source.
+**To-dos.** Add tasks at the end of the to-dos note, after copying it like any other note. If the note does not exist yet, create it and list it under "Notes created". Leave the user's existing tasks and ticks alone.
+
+**New.** Write the note in the notes, people or projects folder with the properties from the rules. `summary` is one sentence. `related` holds links to notes that exist; if nothing is truly related, leave it empty and say so in the receipt. State only what the capture supports. Keep the capture's web address if it has one, and link the source.
 
 **Every processed capture.** Move it to the archive folder without changing its text. If a file with that name is already there, add ` 2` to the name; never overwrite.
 

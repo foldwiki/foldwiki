@@ -1,8 +1,8 @@
 {
   "name": "foldwiki",
   "displayName": "Foldwiki",
-  "version": "0.1.0",
-  "description": "Fold a messy Obsidian inbox into clean, linked notes. Claude shows you a plan first, changes nothing until you say yes, and can undo any run. No terminal or code needed.",
+  "version": "0.2.0",
+  "description": "Throw in work, people, projects and half-ideas. Claude finds each one a place in your Obsidian notes. Claude shows you a plan first, changes nothing until you say yes, and can undo any run. No terminal or code needed.",
   "author": { "name": "Foldwiki" },
   "license": "MIT",
   "keywords": ["obsidian", "notes", "second-brain", "pkm", "markdown"]
